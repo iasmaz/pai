@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz Dia dos Pais 💙</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- DECORAÇÃO -->
+    <div class="estrelas">
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+    </div>
+
+    <div id="coracoes"></div>
+
+
+    <!-- MÚSICA -->
+    <!-- Coloque seu arquivo de música na pasta "musica" -->
+    <audio id="musica" loop>
+        <source src="mp3/Beautiful Boy (Darling Boy) (Remastered 2010).mp4" type="audio/mpeg">
+    </audio>
+
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="decoracao-topo">
+            <span>✦</span>
+            <span>💙</span>
+            <span>✦</span>
+        </div>
+
+        <h1>Feliz Dia dos Pais</h1>
+
+        <div class="linha">
+            <span></span>
+            <b>💙</b>
+            <span></span>
+        </div>
+
+        <p>
+            Uma homenagem feita com muito amor
+            para o melhor pai do mundo.
+        </p>
+
+    </header>
+
+
+    <!-- MENSAGEM -->
+    <section class="mensagem">
+
+        <div class="icone">💙</div>
+
+        <h2>Obrigado por tudo!</h2>
+
+        <div class="linha-pequena"></div>
+
+        <p>
+            Pai, obrigado por cada abraço, cada conselho,
+            cada sorriso e por sempre acreditar em mim.
+            Você é meu maior exemplo de força,
+            amor e dedicação.
+        </p>
+
+        <p class="mensagem-final">
+            Que Deus continue abençoando sua vida.
+            <br>
+            Feliz Dia dos Pais! 💙
+        </p>
+
+    </section>
+
+
+    <!-- ÁLBUM -->
+    <section class="album">
+
+        <div class="titulo-album">
+            <span>✦</span>
+            <h2>Nosso Álbum</h2>
+            <span>✦</span>
+        </div>
+
+        <p class="subtitulo">
+            Alguns momentos especiais que guardamos para sempre. 💙
+        </p>
+
+
+        <div class="polaroids">
+
+
+            <!-- FOTO 1 -->
+            <div
+                class="polaroid"
+                onclick="abrirFoto(
+                    'imgs/WhatsApp Image 2026-08-07 at 21.28.32 (1).jpeg',
+                    '💙 O melhor pai do mundo!'
+                )"
+            >
+
+                <div class="fita"></div>
+
+                <img
+                    src="imgs/WhatsApp Image 2026-08-07 at 21.28.32 (1).jpeg"
+                    alt="Foto com o pai"
+                >
+
+                <h3>Meu Pai</h3>
+
+                <small>💙 Um amor para a vida toda</small>
+
+            </div>
+
+
+            <!-- FOTO 2 -->
+            <div
+                class="polaroid"
+                onclick="abrirFoto(
+                    'imgs/WhatsApp Image 2026-08-07 at 21.28.32.jpeg',
+                    '❤️ Meu maior herói.'
+                )"
+            >
+
+                <div class="fita"></div>
+
+                <img
+                    src="imgs/WhatsApp Image 2026-08-07 at 21.28.32.jpeg"
+                    alt="Meu herói"
+                >
+
+                <h3>Meu Herói</h3>
+
+                <small>❤️ Sempre ao meu lado</small>
+
+            </div>
+
+
+            <!-- FOTO 3 -->
+            <div
+                class="polaroid"
+                onclick="abrirFoto(
+                    'imgs/WhatsApp Image 2026-08-07 at 21.30.35.jpeg',
+                    '✨ Meu maior exemplo.'
+                )"
+            >
+
+                <div class="fita"></div>
+
+                <img
+                    src="imgs/WhatsApp Image 2026-08-07 at 21.30.35.jpeg"
+                    alt="Meu exemplo"
+                >
+
+                <h3>Meu Exemplo</h3>
+
+                <small>✨ Para sempre uma inspiração</small>
+
+            </div>
+
+
+            <!-- FOTO 4 -->
+            <div
+                class="polaroid"
+                onclick="abrirFoto(
+                    'imgs/WhatsApp Image 2026-08-07 at 21.36.07.jpeg',
+                    '🥰 Te amo para sempre!'
+                )"
+            >
+
+                <div class="fita"></div>
+
+                <img
+                    src="imgs/WhatsApp Image 2026-08-07 at 21.36.07.jpeg"
+                    alt="Te amo"
+                >
+
+                <h3>Te Amo</h3>
+
+                <small>🥰 Para sempre</small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FRASE FINAL -->
+    <section class="final">
+
+        <div class="coracao-final">💙</div>
+
+        <h2>
+            Pai, você é meu maior presente.
+        </h2>
+
+        <p>
+            Feliz Dia dos Pais!
+        </p>
+
+        <div class="estrelas-final">
+            ✦ ✧ ✦ ✧ ✦
+        </div>
+
+    </section>
+
+
+    <!-- FOTO AMPLIADA -->
+    <div class="janela" id="janela">
+
+        <button
+            class="fechar"
+            onclick="fecharFoto()"
+            aria-label="Fechar"
+        >
+            ×
+        </button>
+
+        <img
+            id="imagemGrande"
+            src=""
+            alt="Foto ampliada"
+        >
+
+        <p id="legenda"></p>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>💙 Feito com amor para o melhor pai do mundo 💙</p>
+
+        <div>✦ ✧ ✦</div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

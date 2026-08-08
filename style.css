@@ -1,0 +1,844 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: "Poppins", sans-serif;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(100, 181, 246, 0.22),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(30, 136, 229, 0.20),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #061525,
+            #0b2943,
+            #164d78
+        );
+}
+
+
+/* ==============================
+   ESTRELAS DO FUNDO
+============================== */
+
+.estrelas {
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.estrelas span {
+    position: absolute;
+
+    color: #90caf9;
+
+    font-size: 22px;
+
+    opacity: 0.5;
+
+    text-shadow:
+        0 0 8px #64b5f6,
+        0 0 20px #2196f3;
+
+    animation: flutuar 5s ease-in-out infinite;
+}
+
+.estrelas span:nth-child(1) {
+    top: 12%;
+    left: 7%;
+}
+
+.estrelas span:nth-child(2) {
+    top: 25%;
+    right: 8%;
+
+    font-size: 30px;
+
+    animation-delay: 1s;
+}
+
+.estrelas span:nth-child(3) {
+    top: 50%;
+    left: 4%;
+
+    animation-delay: 2s;
+}
+
+.estrelas span:nth-child(4) {
+    top: 65%;
+    right: 5%;
+
+    font-size: 28px;
+
+    animation-delay: 3s;
+}
+
+.estrelas span:nth-child(5) {
+    bottom: 15%;
+    left: 15%;
+
+    animation-delay: 4s;
+}
+
+.estrelas span:nth-child(6) {
+    top: 40%;
+    right: 18%;
+
+    animation-delay: 2.5s;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+header {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 70px 20px 45px;
+
+    text-align: center;
+}
+
+.decoracao-topo {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 18px;
+
+    font-size: 28px;
+
+    color: #90caf9;
+
+    text-shadow:
+        0 0 10px #64b5f6,
+        0 0 25px #2196f3;
+
+    animation: pulsar 2.5s infinite;
+}
+
+.decoracao-topo span:nth-child(2) {
+    font-size: 38px;
+}
+
+header h1 {
+    font-size: 55px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 0 10px #ffffff,
+        0 0 25px #64b5f6,
+        0 0 50px #2196f3;
+
+    animation: brilho 3s infinite;
+}
+
+.linha {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    width: 300px;
+
+    margin: 0 auto 20px;
+}
+
+.linha span {
+    width: 100px;
+
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #64b5f6
+    );
+
+    box-shadow: 0 0 10px #64b5f6;
+}
+
+.linha span:last-child {
+    background: linear-gradient(
+        270deg,
+        transparent,
+        #64b5f6
+    );
+}
+
+.linha b {
+    color: #90caf9;
+
+    text-shadow:
+        0 0 10px #64b5f6;
+}
+
+header p {
+    max-width: 750px;
+
+    margin: auto;
+
+    color: #e3f2fd;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   MENSAGEM
+============================== */
+
+.mensagem {
+    position: relative;
+
+    z-index: 2;
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 25px auto;
+
+    padding: 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(144, 202, 249, 0.25);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35);
+
+    backdrop-filter: blur(15px);
+}
+
+.mensagem::before {
+    content: "✦";
+
+    position: absolute;
+
+    top: 15px;
+    left: 20px;
+
+    color: #90caf9;
+
+    text-shadow:
+        0 0 10px #64b5f6;
+}
+
+.mensagem::after {
+    content: "✦";
+
+    position: absolute;
+
+    bottom: 15px;
+    right: 20px;
+
+    color: #90caf9;
+
+    text-shadow:
+        0 0 10px #64b5f6;
+}
+
+.icone {
+    font-size: 32px;
+
+    margin-bottom: 10px;
+
+    filter:
+        drop-shadow(0 0 10px #64b5f6);
+}
+
+.mensagem h2 {
+    font-size: 34px;
+
+    margin-bottom: 18px;
+
+    text-shadow:
+        0 0 15px #64b5f6;
+}
+
+.linha-pequena {
+    width: 70px;
+
+    height: 3px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 10px;
+
+    background: #64b5f6;
+
+    box-shadow:
+        0 0 12px #64b5f6;
+}
+
+.mensagem p {
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+.mensagem-final {
+    margin-top: 18px;
+
+    color: #90caf9;
+
+    font-weight: 600;
+}
+
+
+/* ==============================
+   ÁLBUM
+============================== */
+
+.album {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 75px 20px;
+
+    text-align: center;
+}
+
+.titulo-album {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+}
+
+.titulo-album span {
+    color: #90caf9;
+
+    font-size: 22px;
+
+    text-shadow:
+        0 0 10px #64b5f6;
+}
+
+.album h2 {
+    font-size: 40px;
+
+    text-shadow:
+        0 0 15px #64b5f6,
+        0 0 30px #2196f3;
+}
+
+.subtitulo {
+    margin: 15px auto 50px;
+
+    color: #dcefff;
+
+    font-size: 16px;
+}
+
+.polaroids {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 45px;
+}
+
+
+/* ==============================
+   POLAROID
+============================== */
+
+.polaroid {
+    position: relative;
+
+    width: 220px;
+
+    padding: 15px 15px 25px;
+
+    background: #ffffff;
+
+    color: #263238;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.45);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.polaroid:nth-child(1) {
+    transform: rotate(-7deg);
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(6deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(-5deg);
+}
+
+.polaroid:nth-child(4) {
+    transform: rotate(7deg);
+}
+
+.polaroid:hover {
+    transform: scale(1.08) rotate(0deg);
+
+    z-index: 10;
+
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.55);
+}
+
+.polaroid img {
+    width: 100%;
+
+    height: 250px;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+}
+
+.polaroid h3 {
+    margin-top: 14px;
+
+    font-size: 20px;
+}
+
+.polaroid small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #607d8b;
+
+    font-size: 11px;
+}
+
+.polaroid::after {
+    content: "💙";
+
+    position: absolute;
+
+    right: 8px;
+
+    bottom: 5px;
+
+    font-size: 13px;
+}
+
+
+/* ==============================
+   FITA
+============================== */
+
+.fita {
+    position: absolute;
+
+    width: 90px;
+
+    height: 22px;
+
+    top: -10px;
+
+    left: 50%;
+
+    background: #fff4a3;
+
+    border-radius: 3px;
+
+    transform:
+        translateX(-50%)
+        rotate(-8deg);
+
+    opacity: 0.9;
+
+    z-index: 5;
+}
+
+
+/* ==============================
+   CORAÇÕES
+============================== */
+
+#coracoes {
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 2500;
+}
+
+.coracao {
+    position: absolute;
+
+    top: -40px;
+
+    animation:
+        cair linear forwards;
+
+    filter:
+        drop-shadow(0 0 8px #64b5f6);
+}
+
+@keyframes cair {
+    0% {
+        transform:
+            translateY(-40px)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* ==============================
+   FOTO AMPLIADA
+============================== */
+
+.janela {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    background: rgba(0, 0, 0, 0.93);
+
+    z-index: 5000;
+}
+
+.janela img {
+    max-width: 90%;
+
+    max-height: 75vh;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.7);
+}
+
+.fechar {
+    position: absolute;
+
+    top: 20px;
+
+    right: 30px;
+
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    font-size: 40px;
+
+    cursor: pointer;
+}
+
+.fechar:hover {
+    color: #64b5f6;
+}
+
+#legenda {
+    margin-top: 20px;
+
+    max-width: 90%;
+
+    text-align: center;
+
+    font-size: 23px;
+
+    font-weight: 600;
+}
+
+
+/* ==============================
+   FINAL
+============================== */
+
+.final {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 60px 20px;
+
+    text-align: center;
+}
+
+.coracao-final {
+    font-size: 42px;
+
+    filter:
+        drop-shadow(0 0 12px #64b5f6);
+
+    animation: pulsar 2s infinite;
+}
+
+.final h2 {
+    margin-top: 15px;
+
+    font-size: 28px;
+
+    text-shadow:
+        0 0 15px #64b5f6;
+}
+
+.final p {
+    margin-top: 10px;
+
+    color: #90caf9;
+
+    font-size: 20px;
+
+    font-weight: 600;
+}
+
+.estrelas-final {
+    margin-top: 18px;
+
+    color: #90caf9;
+
+    font-size: 22px;
+
+    letter-spacing: 8px;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: #061525;
+
+    border-top: 1px solid rgba(100, 181, 246, 0.25);
+
+    color: #dcefff;
+
+    line-height: 2;
+}
+
+
+/* ==============================
+   ANIMAÇÕES
+============================== */
+
+@keyframes brilho {
+    0% {
+        text-shadow:
+            0 0 10px #ffffff,
+            0 0 20px #64b5f6;
+    }
+
+    50% {
+        text-shadow:
+            0 0 20px #ffffff,
+            0 0 40px #64b5f6,
+            0 0 60px #2196f3;
+    }
+
+    100% {
+        text-shadow:
+            0 0 10px #ffffff,
+            0 0 20px #64b5f6;
+    }
+}
+
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+        opacity: 0.4;
+    }
+
+    50% {
+        transform: translateY(-15px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 0.4;
+    }
+}
+
+
+/* ==============================
+   CELULAR
+============================== */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 50px 15px 35px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    .linha {
+        width: 220px;
+    }
+
+    .linha span {
+        width: 65px;
+    }
+
+    .mensagem {
+        width: 92%;
+
+        padding: 25px;
+    }
+
+    .mensagem h2 {
+        font-size: 28px;
+    }
+
+    .mensagem p {
+        font-size: 16px;
+    }
+
+    .album {
+        padding: 55px 15px;
+    }
+
+    .album h2 {
+        font-size: 30px;
+    }
+
+    .polaroids {
+        gap: 30px;
+    }
+
+    .polaroid {
+        width: 180px;
+    }
+
+    .polaroid img {
+        height: 210px;
+    }
+
+    .janela img {
+        max-width: 95%;
+        max-height: 70vh;
+    }
+
+    #legenda {
+        font-size: 18px;
+    }
+
+    .fechar {
+        top: 15px;
+        right: 20px;
+
+        font-size: 32px;
+    }
+
+    .final h2 {
+        font-size: 23px;
+    }
+}
